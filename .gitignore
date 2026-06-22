@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+vendor/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# build and runtime
+dist/
+build/
+target/
+coverage/
+*.log
+*.pid
+
+# local data and secrets
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+
+# editor and os
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

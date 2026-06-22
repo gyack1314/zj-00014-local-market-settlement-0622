@@ -1,0 +1,17 @@
+{
+  "project": "zj-00014-local-market-settlement",
+  "theme": "汇总端午文化市集农户、商户、文创摊位的订单和分账。",
+  "starter": true,
+  "records": [
+    {
+      "id": "sample-001",
+      "name": "示例记录一",
+      "status": "pending"
+    },
+    {
+      "id": "sample-002",
+      "name": "示例记录二",
+      "status": "review"
+    }
+  ]
+}
